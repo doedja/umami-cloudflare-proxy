@@ -6,6 +6,11 @@ compatibility_date = "2025-05-01"
 workers_dev = false
 
 [vars]
-# Set this to your Umami instance hostname (no protocol, no path).
+# Hostname of your Umami instance (no protocol, no path).
 # e.g. "umami.yourdomain.com"
 UMAMI_HOST = "your-umami.example.com"
+
+# Optional path prefix for path-based mode (e.g. "/_a" so requests
+# to yoursite.com/_a/script.js get forwarded as /script.js to Umami).
+# Leave empty "" for subdomain-only mode (Custom Domain -> Worker).
+BASE_PATH = ""
