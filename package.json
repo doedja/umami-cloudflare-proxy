@@ -1,0 +1,34 @@
+{
+  "name": "umami-cloudflare-proxy",
+  "version": "0.1.0",
+  "description": "Cloudflare Worker that proxies Umami analytics across multiple sites with anti-adblock subdomain routing",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doedja/umami-cloudflare-proxy.git"
+  },
+  "keywords": [
+    "umami",
+    "analytics",
+    "cloudflare-workers",
+    "anti-adblock",
+    "self-hosted",
+    "privacy"
+  ],
+  "author": "doedja",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/doedja/umami-cloudflare-proxy/issues"
+  },
+  "homepage": "https://github.com/doedja/umami-cloudflare-proxy#readme",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250501.0",
+    "typescript": "^5.6.0",
+    "wrangler": "^4.0.0"
+  }
+}

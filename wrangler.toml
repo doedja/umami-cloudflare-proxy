@@ -1,0 +1,11 @@
+name = "umami-proxy"
+main = "src/index.ts"
+compatibility_date = "2025-05-01"
+
+# Disable the *.workers.dev URL. Custom Domains are how clients reach the Worker.
+workers_dev = false
+
+[vars]
+# Set this to your Umami instance hostname (no protocol, no path).
+# e.g. "umami.yourdomain.com"
+UMAMI_HOST = "your-umami.example.com"
